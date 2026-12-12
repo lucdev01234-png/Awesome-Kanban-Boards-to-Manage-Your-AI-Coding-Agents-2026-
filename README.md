@@ -158,6 +158,20 @@ Trello can provide a lightweight way to organize tasks assigned to AI coding age
 
 ---
 
+### 7. [Orkas](https://orkas.ai/?source=gh_kanbanagents) — Best for Desktop Agent Workflows
+
+Orkas is a local-first desktop workspace for AI-assisted work in a project folder.
+
+**Key capabilities:**
+
+- Run installed coding agents such as Claude Code, Codex, or OpenCode in a project directory.
+- Organize project tasks and to-dos from the same desktop workspace.
+- Review agent output and handle supported native CLI permission requests in the task.
+
+**Best for:** Developers who want project organization and coding-agent sessions together on macOS or Windows.
+
+---
+
 ## Comparison: Which AI Coding Agent Kanban Board Should You Choose?
 
 | Tool | Main strength | Best suited for |
@@ -168,6 +182,7 @@ Trello can provide a lightweight way to organize tasks assigned to AI coding age
 | Jira | Advanced workflows | Larger organizations |
 | Plane | Open-source flexibility | Self-hosted teams |
 | Trello | Simple visual boards | Individuals and small teams |
+| Orkas | Desktop task and agent coordination | Local project workflows |
 
 These tools do not all provide the same level of native agent coordination. Some focus on project tracking, while others connect task management more directly to AI agent execution.
 
